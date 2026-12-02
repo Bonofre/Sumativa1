@@ -23,6 +23,3 @@ Mi primera app en **Jetpack Compose**: una tarjeta de presentación personal con
 ## 🚀 Ejecutarlo
 
 Abrir en **Android Studio** y ejecutar en un emulador o dispositivo con **Android 7.0 (API 24)** o superior.
-
----
-Proyecto académico · Desarrollado por **Brayan Onofre Calle** · [Portafolio](https://bonofreproyectos.cl)
