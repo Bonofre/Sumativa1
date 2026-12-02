@@ -11,7 +11,7 @@ Mi primera app en **Jetpack Compose**: una tarjeta de presentación personal con
 ## ✨ Qué muestra
 
 - Nombre y cargo con la tipografía de **Material 3**.
-- Datos de contacto (teléfono, redes, correo y ciudad), cada uno con su ícono.
+- Datos de contacto (teléfono, LinkedIn, correo y ciudad), cada uno con su ícono.
 - Vista previa en Android Studio con `@Preview`.
 
 ## 🧠 Qué aprendí

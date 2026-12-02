@@ -103,12 +103,12 @@ fun TarjetaPresentacion(modifier: Modifier = Modifier) {
 
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Image(
-                    painter = painterResource(id = R.drawable.insta),
-                    contentDescription = "Instagram",
+                    painter = painterResource(id = R.drawable.linkedin),
+                    contentDescription = "LinkedIn",
                     modifier = Modifier.size(24.dp)
                 )
                 Spacer(modifier = Modifier.width(8.dp))
-                Text(text = "@onofre_bryanuwu")
+                Text(text = "linkedin.com/in/bonofre")
             }
             Spacer(modifier = Modifier.height(8.dp))
 
